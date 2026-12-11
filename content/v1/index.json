@@ -5,5 +5,26 @@
     "availableYears": [
         "2026-2027"
     ],
-    "updatedAtIso": "2026-11-27T12:00:00Z"
+    "updatedAtIso": "2026-11-27T12:00:00Z",
+    "academicCalendars": [
+        {
+            "academicYear": "2026-2027",
+            "orientationStart": "2026-09-07",
+            "orientationEnd": "2026-09-11",
+            "term1Start": "2026-09-14",
+            "term1End": "2027-01-22",
+            "break1Start": "2026-11-16",
+            "break1End": "2026-11-20",
+            "semesterBreakStart": "2027-01-25",
+            "semesterBreakEnd": "2027-02-05",
+            "term2Start": "2027-02-08",
+            "term2End": "2027-06-25",
+            "break2Start": "2027-03-08",
+            "break2End": "2027-03-12",
+            "summerBreakStart": "2027-06-26",
+            "nextYearEstimatedStart": "2027-09-13",
+            "promotionPromptStart": "2027-08-15",
+            "totalInstructionWeeks": 36
+        }
+    ]
 }
