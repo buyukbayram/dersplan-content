@@ -5,7 +5,7 @@
     "availableYears": [
         "2026-2027"
     ],
-    "updatedAtIso": "2026-11-27T12:00:00Z",
+    "updatedAtIso": "2026-12-14T09:00:00Z",
     "academicCalendars": [
         {
             "academicYear": "2026-2027",
@@ -26,5 +26,9 @@
             "promotionPromptStart": "2027-08-15",
             "totalInstructionWeeks": 36
         }
-    ]
+    ],
+    "mirrorBaseUrls": [
+        "https://buyukbayram.github.io/dersplan-content/content/v1/"
+    ],
+    "preferredBaseUrl": null
 }

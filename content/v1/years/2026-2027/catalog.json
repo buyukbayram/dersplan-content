@@ -1,7 +1,7 @@
 {
     "schemaVersion": 1,
     "academicYear": "2026-2027",
-    "updatedAtIso": "2026-11-27T12:00:00Z",
+    "updatedAtIso": "2026-12-14T09:00:00Z",
     "packs": [
         {
             "packId": "grade_01_w11",
@@ -13,8 +13,8 @@
             "displayName": "1. Sınıf — 11. Hafta Ders & Etkinlik Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_01_w11.zip",
             "contentVersion": 1,
-            "sha256": "12d388cbf781a2fd7a11d5719cdef53869f4d60154e3e994fb731d9b259e5467",
-            "sizeBytes": 25100,
+            "sha256": "3766c45d71cd727fa7532692bf277049b383633cd31a86c9e321482570448170",
+            "sizeBytes": 26777,
             "notesCount": 3,
             "examsCount": 2,
             "strategiesCount": 3,
@@ -23,7 +23,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_01",
-            "summaryTr": "11. Hafta Eğlenceli Ders Paketi: 3. ve 4. Harf Grubuyla Hece ve Kelime Kuruyorum • Toplama İşlemi ve Neşeli Problemler • Evimizde Hayat: Ailem ve Görevlerim renkli konu özetleri ve neşeli mini etkinlik soruları."
+            "summaryTr": "11. Hafta Eğlenceli Ders Paketi: 3. ve 4. Harf Grubuyla Hece ve Kelime Kuruyorum • Toplama İşlemi ve Neşeli Problemler • Evimizde Hayat: Ailem ve Görevlerim renkli konu özetleri ve neşeli mini etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_02_w11",
@@ -35,8 +37,8 @@
             "displayName": "2. Sınıf — 11. Hafta Ders & Etkinlik Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_02_w11.zip",
             "contentVersion": 1,
-            "sha256": "0e63557287c4908946003648944558e67ff5ed8f7d5d6d4f145fd071800c2d47",
-            "sizeBytes": 26378,
+            "sha256": "1c9fc39db4fc6813b01d6e08af510b972f5b4ef2ff06df5224adf5e82bfd05f9",
+            "sizeBytes": 27650,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -45,7 +47,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_02",
-            "summaryTr": "11. Hafta Eğlenceli Ders Paketi: Anlamlı ve Kurallı Cümle Nasıl Kurulur? • Zihinden Toplama-Çıkarma ve İki İşlemli Problemler • Akrabalarımız, Ev Adresimiz ve Planlı Yaşam • Unit 3: In the Classroom (Sınıf İçi Yönergeler) renkli konu özetleri ve neşeli mini etkinlik soruları."
+            "summaryTr": "11. Hafta Eğlenceli Ders Paketi: Anlamlı ve Kurallı Cümle Nasıl Kurulur? • Zihinden Toplama-Çıkarma ve İki İşlemli Problemler • Akrabalarımız, Ev Adresimiz ve Planlı Yaşam • Unit 3: In the Classroom (Sınıf İçi Yönergeler) renkli konu özetleri ve neşeli mini etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_03_w11",
@@ -57,8 +61,8 @@
             "displayName": "3. Sınıf — 11. Hafta Ders & Yazılı Hazırlık Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_03_w11.zip",
             "contentVersion": 1,
-            "sha256": "93db55d50af4d1e4a39a58c363b82adf0d12c96664ef31f014178925188e8e12",
-            "sizeBytes": 34099,
+            "sha256": "26266e474dfd41a659579b49e71b2b21ed8a440959e3f66eaf8b6b17c488780b",
+            "sizeBytes": 34857,
             "notesCount": 5,
             "examsCount": 2,
             "strategiesCount": 5,
@@ -67,7 +71,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_03",
-            "summaryTr": "11. Hafta Eğlenceli Ders Paketi: Hikâye Unsurları, Metnin Konusu ve Ana Fikri • Üç Basamaklı Çarpma ve 10, 100 ile Kısa Yoldan Çarpma • Varlıkların Hareket Özellikleri ve İtme-Çekme Kuvveti • Komşuluk İlişkileri, Ev Krokisi ve Bütçe Tasarrufu renkli konu özetleri ve neşeli mini etkinlik soruları."
+            "summaryTr": "11. Hafta Eğlenceli Ders Paketi: Hikâye Unsurları, Metnin Konusu ve Ana Fikri • Üç Basamaklı Çarpma ve 10, 100 ile Kısa Yoldan Çarpma • Varlıkların Hareket Özellikleri ve İtme-Çekme Kuvveti • Komşuluk İlişkileri, Ev Krokisi ve Bütçe Tasarrufu renkli konu özetleri ve neşeli mini etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_04_w11",
@@ -79,8 +85,8 @@
             "displayName": "4. Sınıf — 11. Hafta Ders & Yazılı Hazırlık Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_04_w11.zip",
             "contentVersion": 1,
-            "sha256": "3ca96e04456e1886b5178119d860faeebf7eb488ea08dba416df6852b34baac1",
-            "sizeBytes": 40693,
+            "sha256": "622daa3dafc45ad047a54e7d3c4077036b5e8ede88cb1084084720ebbdca95bb",
+            "sizeBytes": 41788,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -89,7 +95,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_04",
-            "summaryTr": "11. Hafta Eğlenceli Ders Paketi: Kök, Yapım Ekleri, Çekim Ekleri ve Ses Olayları • Çok Basamaklı Çarpma, Bölme ve Dört İşlem Problemleri • 3. Ünite: Kuvvetin Cisimler Üzerindeki Etkisi ve Mıknatıslar • Yönlerimiz, Kroki, Hava Olayları ve Doğal Afetler renkli konu özetleri ve neşeli mini etkinlik soruları."
+            "summaryTr": "11. Hafta Eğlenceli Ders Paketi: Kök, Yapım Ekleri, Çekim Ekleri ve Ses Olayları • Çok Basamaklı Çarpma, Bölme ve Dört İşlem Problemleri • 3. Ünite: Kuvvetin Cisimler Üzerindeki Etkisi ve Mıknatıslar • Yönlerimiz, Kroki, Hava Olayları ve Doğal Afetler renkli konu özetleri ve neşeli mini etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_05_w11",
@@ -101,8 +109,8 @@
             "displayName": "5. Sınıf — 11. Hafta Ders & Yazılı Hazırlık Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_05_w11.zip",
             "contentVersion": 1,
-            "sha256": "91af1fc1a4d4e8e494539c09411ed8ada2fde43edc2676c7d637ef98faf0321c",
-            "sizeBytes": 46847,
+            "sha256": "9a5f34570b54970a6aea32378af69ee2d0de806bcb1eea4f0449e1f659dfe028",
+            "sizeBytes": 48346,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -111,7 +119,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_05",
-            "summaryTr": "11. Hafta Ders & Yazılı Paketi: Sözcükte Yapı: İsim/Fiil Kökleri, Yapım ve Çekim Ekleri • Parantezli İşlemler, Kalanlı Bölme Yorumu ve Problemler • 3. Ünite: Canlıların Yapısına Yolculuk — Hücre ve Organizasyon • İlimizin Göreceli Konumu, Doğal-Beşerî Unsurlar ve Afetler konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "11. Hafta Ders & Yazılı Paketi: Sözcükte Yapı: İsim/Fiil Kökleri, Yapım ve Çekim Ekleri • Parantezli İşlemler, Kalanlı Bölme Yorumu ve Problemler • 3. Ünite: Canlıların Yapısına Yolculuk — Hücre ve Organizasyon • İlimizin Göreceli Konumu, Doğal-Beşerî Unsurlar ve Afetler konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_06_w11",
@@ -123,8 +133,8 @@
             "displayName": "6. Sınıf — 11. Hafta Ders & Yazılı Hazırlık Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_06_w11.zip",
             "contentVersion": 1,
-            "sha256": "4104870901c9205e8ef278affdef28fc39e3e8cbd77a88159f3945a7c36adec7",
-            "sizeBytes": 47805,
+            "sha256": "bbad314cf1183b0f861e650d7eb6e7417f375871eb0a544b68f0a5bb86949d3f",
+            "sizeBytes": 49139,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -133,7 +143,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_06",
-            "summaryTr": "11. Hafta Ders & Yazılı Paketi: İsim Tamlamaları ve Sıfat Tamlamaları Tam Rehberi • Tam Sayıları Karşılaştırma, Sıralama ve Mutlak Değer • 2. Ünite: Vücudumuzdaki Sistemler Tam Özet Fasikülü • Orta Asya Türk Devletleri, İslamiyet'in Kabulü ve Anadolu'nun Yurt Olması konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "11. Hafta Ders & Yazılı Paketi: İsim Tamlamaları ve Sıfat Tamlamaları Tam Rehberi • Tam Sayıları Karşılaştırma, Sıralama ve Mutlak Değer • 2. Ünite: Vücudumuzdaki Sistemler Tam Özet Fasikülü • Orta Asya Türk Devletleri, İslamiyet'in Kabulü ve Anadolu'nun Yurt Olması konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_07_w11",
@@ -145,8 +157,8 @@
             "displayName": "7. Sınıf — 11. Hafta MEB Yazılı & Kazanım Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_07_w11.zip",
             "contentVersion": 1,
-            "sha256": "7a2cf3d6141281456d2af3a350f88e44046a29141cbd9431460d71ceaf0220f2",
-            "sizeBytes": 63966,
+            "sha256": "f64a7da9af768f1b76a65116355a87e3537a7938236941a7197fe2100ccddb2c",
+            "sizeBytes": 66123,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -155,7 +167,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_07",
-            "summaryTr": "Ek Fiil ve Fiilde Yapı, Cebirsel İfadelerle İşlemler ve Sayı Örüntüleri, Kütle-Ağırlık ve Fiziksel İş-Enerji, Osmanlı'nın Kuruluşu ve Avrupa'da Uyanış, Biographies (Simple Past) ve Hac-Kurban İbadeti tam ders notları, yazılı stratejileri ve 3 adet yazılı provası."
+            "summaryTr": "Ek Fiil ve Fiilde Yapı, Cebirsel İfadelerle İşlemler ve Sayı Örüntüleri, Kütle-Ağırlık ve Fiziksel İş-Enerji, Osmanlı'nın Kuruluşu ve Avrupa'da Uyanış, Biographies (Simple Past) ve Hac-Kurban İbadeti tam ders notları, yazılı stratejileri ve 3 adet yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_08_w11",
@@ -167,8 +181,8 @@
             "displayName": "8. Sınıf — 11. Hafta MEB Yazılı & Okul Kazanım Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_08_w11.zip",
             "contentVersion": 1,
-            "sha256": "9fd7cf3ca659d3ba77c1f6adf67020c8287d30640c452f04fd2870da1dc8fecd",
-            "sizeBytes": 64569,
+            "sha256": "72db8d78d4430b8a2197e8179d7e058997939bf5cce4c1b79f5d18cf092d44e8",
+            "sizeBytes": 65563,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -177,7 +191,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_08",
-            "summaryTr": "Paragrafta Anlam ve Yapı, Kareköklü İfadeler ve Gerçek Sayılar, Katı-Sıvı-Gaz Basıncı, Genelgeler-Kongreler-Misak-ı Millî ve TBMM, Zekât-Sadaka ve Maun Suresi, In the Kitchen (Unit 3) okul yazılı stratejileri, tam ders notları ve 3 adet MEB açık uçlu yazılı provası."
+            "summaryTr": "Paragrafta Anlam ve Yapı, Kareköklü İfadeler ve Gerçek Sayılar, Katı-Sıvı-Gaz Basıncı, Genelgeler-Kongreler-Misak-ı Millî ve TBMM, Zekât-Sadaka ve Maun Suresi, In the Kitchen (Unit 3) okul yazılı stratejileri, tam ders notları ve 3 adet MEB açık uçlu yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_09_w11",
@@ -189,8 +205,8 @@
             "displayName": "9. Sınıf — 11. Hafta Ders & Yazılı Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_09_w11.zip",
             "contentVersion": 1,
-            "sha256": "73f570236d061ac2064fda1b402a2f47b26747ab1b1af9461e9eee0336b197bd",
-            "sizeBytes": 68235,
+            "sha256": "8f1a24c1c15568ff86c8aecad29bcb08b3fe6ce390c4194b04507a8abc6b02e5",
+            "sizeBytes": 68974,
             "notesCount": 8,
             "examsCount": 3,
             "strategiesCount": 8,
@@ -199,7 +215,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_09",
-            "summaryTr": "Şiir Bilgisi ve Söz Sanatları, Birinci Dereceden Denklem-Eşitsizlikler ve Mutlak Değer, Akışkanlar ve Basınç, Atomun Yapısı ve İzotop-İzobar-İzoton, Canlıların Temel Bileşenleri, İlk Çağ Uygarlıkları, Harita Bilgisi ve İzohipsler ile Unit 3-4 Simple Present Tense lise yazılı stratejileri, tam fasikül ders notları ve 3 adet 5 şıklı + açık uçlu MEB okul yazılı provası."
+            "summaryTr": "Şiir Bilgisi ve Söz Sanatları, Birinci Dereceden Denklem-Eşitsizlikler ve Mutlak Değer, Akışkanlar ve Basınç, Atomun Yapısı ve İzotop-İzobar-İzoton, Canlıların Temel Bileşenleri, İlk Çağ Uygarlıkları, Harita Bilgisi ve İzohipsler ile Unit 3-4 Simple Present Tense lise yazılı stratejileri, tam fasikül ders notları ve 3 adet 5 şıklı + açık uçlu MEB okul yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_10_w11",
@@ -211,8 +229,8 @@
             "displayName": "10. Sınıf — 11. Hafta Ders & Yazılı Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_10_w11.zip",
             "contentVersion": 1,
-            "sha256": "14132f99679ea239b054962e3c27f808fea2d63f44a3de3c5e76b1244d14f33f",
-            "sizeBytes": 70676,
+            "sha256": "563742608c4b5ac2730b3a46441f0552b7d63fab2305d4a2cdcf10282ff2b55e",
+            "sizeBytes": 72546,
             "notesCount": 8,
             "examsCount": 3,
             "strategiesCount": 8,
@@ -221,7 +239,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_10",
-            "summaryTr": "Şiir Geleneği ve İsim Tamlamaları, Fonksiyonlar (Bileşke ve Ters Fonksiyon), Mıknatıslar ve Manyetik Alan, Kimyasal Tepkimeler ve Hesaplamalar, Mayoz ve Eşeyli Üreme, Beylikten Devlete Osmanlı, Dış Kuvvetler ve Türkiye'nin Yer Şekilleri ile Varlık ve Bilgi Felsefesi yazılı stratejileri, tam fasikül ders notları ve 3 adet 5 şıklı + açık uçlu MEB okul yazılı provası."
+            "summaryTr": "Şiir Geleneği ve İsim Tamlamaları, Fonksiyonlar (Bileşke ve Ters Fonksiyon), Mıknatıslar ve Manyetik Alan, Kimyasal Tepkimeler ve Hesaplamalar, Mayoz ve Eşeyli Üreme, Beylikten Devlete Osmanlı, Dış Kuvvetler ve Türkiye'nin Yer Şekilleri ile Varlık ve Bilgi Felsefesi yazılı stratejileri, tam fasikül ders notları ve 3 adet 5 şıklı + açık uçlu MEB okul yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_11_w11",
@@ -233,8 +253,8 @@
             "displayName": "11. Sınıf — 11. Hafta Ders & Yazılı Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_11_w11.zip",
             "contentVersion": 1,
-            "sha256": "75fbb2012b3d9cd3d020dec8cb45c66b0a830a914a3b8455adc6714fdc1bd953",
-            "sizeBytes": 74926,
+            "sha256": "805e6690eb63691330b91fa2dc4b4547d64a2c9a63072af6ececc0d90b729b5e",
+            "sizeBytes": 84496,
             "notesCount": 8,
             "examsCount": 3,
             "strategiesCount": 8,
@@ -243,7 +263,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_11",
-            "summaryTr": "Tanzimat'tan Millî Edebiyata Şiir ve Cümlenin Ögeleri, Doğrunun Analitik İncelenmesi, Bir ve İki Boyutta Atış Hareketleri, Gazlar ve İdeal Gaz Denklemi, Duyu Organları ve Destek-Hareket Sistemi, Değişim Çağında Avrupa ve Osmanlı, Nüfus Politikaları ve Şehirler ile MS 2.–15. Yüzyıl (Hristiyan ve İslam) Felsefesi yazılı stratejileri, tam fasikül ders notları ve 3 adet 5 şıklı + açık uçlu MEB okul yazılı provası."
+            "summaryTr": "Tanzimat'tan Millî Edebiyata Şiir ve Cümlenin Ögeleri, Doğrunun Analitik İncelenmesi, Bir ve İki Boyutta Atış Hareketleri, Gazlar ve İdeal Gaz Denklemi, Duyu Organları ve Destek-Hareket Sistemi, Değişim Çağında Avrupa ve Osmanlı, Nüfus Politikaları ve Şehirler ile MS 2.–15. Yüzyıl (Hristiyan ve İslam) Felsefesi yazılı stratejileri, tam fasikül ders notları ve 3 adet 5 şıklı + açık uçlu MEB okul yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_12_w11",
@@ -255,8 +277,8 @@
             "displayName": "12. Sınıf — 11. Hafta Okul Ders & Yazılı Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_12_w11.zip",
             "contentVersion": 1,
-            "sha256": "52ca6a58e7802da4b06eafc926c75cebf1041a56d515d425fef309a1b71bdccc",
-            "sizeBytes": 87295,
+            "sha256": "769954565f584ee352ef57450a6858dfb7bb703a4db0f6394a701df37e0d470f",
+            "sizeBytes": 89340,
             "notesCount": 8,
             "examsCount": 3,
             "strategiesCount": 8,
@@ -265,7 +287,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_12",
-            "summaryTr": "Trigonometrik Özdeşlikler, Toplam-Fark, İki Kat Açı ve Denklemler; İş-Enerji, İtme-Momentum, Tork ve Denge; Entalpi-Hess Yasası, Tepkime Hızı ve Kimyasal Denge; İnsan Fizyolojisi II (Dolaşım-Solunum-Üriner) ve Komünite-Popülasyon Ekolojisi; Halk-Divan Edebiyatı ve Paragraf Anlatım Teknikleri; Osmanlı Siyasi ve Medeniyet Tarihi; Nüfus Politikaları, Şehirler ve Türkiye Ekonomisi ile Clauses & Connectors (Relative & Noun Clauses) 12. sınıf yazılı stratejileri, tam fasikül ders notları ve 3 adet 5 şıklı + açık uçlu MEB okul yazılı provası."
+            "summaryTr": "Trigonometrik Özdeşlikler, Toplam-Fark, İki Kat Açı ve Denklemler; İş-Enerji, İtme-Momentum, Tork ve Denge; Entalpi-Hess Yasası, Tepkime Hızı ve Kimyasal Denge; İnsan Fizyolojisi II (Dolaşım-Solunum-Üriner) ve Komünite-Popülasyon Ekolojisi; Halk-Divan Edebiyatı ve Paragraf Anlatım Teknikleri; Osmanlı Siyasi ve Medeniyet Tarihi; Nüfus Politikaları, Şehirler ve Türkiye Ekonomisi ile Clauses & Connectors (Relative & Noun Clauses) 12. sınıf yazılı stratejileri, tam fasikül ders notları ve 3 adet 5 şıklı + açık uçlu MEB okul yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_lgs_w11",
@@ -277,8 +301,8 @@
             "displayName": "LGS — 11. Hafta Yeni Nesil Kamp & Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_lgs_w11.zip",
             "contentVersion": 1,
-            "sha256": "8cab5db052abeeaff3fa48163239411c1e8a37dac1e7bd2ec3c7189cebaf4c82",
-            "sizeBytes": 58850,
+            "sha256": "4275a3af8ad64e6017fdf761e657edbe4b36fb9b116a8f008aab99d396c7928e",
+            "sizeBytes": 60395,
             "notesCount": 6,
             "examsCount": 2,
             "strategiesCount": 6,
@@ -287,7 +311,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_lgs",
-            "summaryTr": "LGS Katsayı 4 (Türkçe, Matematik, Fen Bilimleri) ve Katsayı 1 (T.C. İnkılap Tarihi, Din Kültürü, İngilizce) 11. hafta yeni nesil soru çözüm taktikleri, 6 adet LGS Kamp Fasikül Notu ve 2 adet kapsamlı (Sayısal + Sözel) Yeni Nesil LGS Mini Deneme Sınavı."
+            "summaryTr": "LGS Katsayı 4 (Türkçe, Matematik, Fen Bilimleri) ve Katsayı 1 (T.C. İnkılap Tarihi, Din Kültürü, İngilizce) 11. hafta yeni nesil soru çözüm taktikleri, 6 adet LGS Kamp Fasikül Notu ve 2 adet kapsamlı (Sayısal + Sözel) Yeni Nesil LGS Mini Deneme Sınavı.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yds_w11",
@@ -299,8 +325,8 @@
             "displayName": "YDS Akademik İngilizce — 11. Hafta Strateji & Mini Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yds_w11.zip",
             "contentVersion": 1,
-            "sha256": "ab16f3c812e5b0e9310c83d01b8da3374687c7ef9f72ddbf4cc16581931e90cd",
-            "sizeBytes": 58888,
+            "sha256": "becf4a7eb8184859afa77f62a4e1f6c8787991da0f1fae6ad683aeb58cd1212c",
+            "sizeBytes": 59097,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -309,7 +335,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yds",
-            "summaryTr": "11. Hafta Sınav Paketi: YDS Akademik Fasikül 1: C1–C2 Academic Vocabulary, Phrasal Verbs & Collocations • YDS Akademik Fasikül 2: Complex Conjunctions, Relative & Noun Clauses • YDS Akademik Fasikül 3: Subjunctive, Epistemik Modallar ve Participle Reductions • YDS Akademik Fasikül 4: Academic Reading, Sentence Completion & Translation koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri."
+            "summaryTr": "11. Hafta Sınav Paketi: YDS Akademik Fasikül 1: C1–C2 Academic Vocabulary, Phrasal Verbs & Collocations • YDS Akademik Fasikül 2: Complex Conjunctions, Relative & Noun Clauses • YDS Akademik Fasikül 3: Subjunctive, Epistemik Modallar ve Participle Reductions • YDS Akademik Fasikül 4: Academic Reading, Sentence Completion & Translation koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_ayt_ea_w11",
@@ -321,8 +349,8 @@
             "displayName": "YKS AYT Eşit Ağırlık — 11. Hafta Alan Kamp Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_ayt_ea_w11.zip",
             "contentVersion": 1,
-            "sha256": "cba4dad8da5cab95d65e228c2edeab2fcf75a16b3918fa63d23545accafda04a",
-            "sizeBytes": 54135,
+            "sha256": "72138a2b85efff3b70e45ec5181d825fd7868753dd5c15cd67d3b9d14489e5aa",
+            "sizeBytes": 54148,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -331,7 +359,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yks_ayt_ea",
-            "summaryTr": "11. Hafta Sınav Paketi: AYT EA Matematik Fasikülü: Trigonometri, Logaritma ve Diziler Üçlü Kampı • AYT Edebiyat Fasikülü: Geçiş Dönemi, Halk ve Divan Edebiyatı Şair-Eser Atlası • AYT Tarih-1 Fasikülü: Osmanlı Devlet Teşkilatı, Toprak Sistemi ve Islahatlar • AYT Coğrafya-1 Fasikülü: Nüfus Politikaları ve Şehirlerin Fonksiyonları koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri."
+            "summaryTr": "11. Hafta Sınav Paketi: AYT EA Matematik Fasikülü: Trigonometri, Logaritma ve Diziler Üçlü Kampı • AYT Edebiyat Fasikülü: Geçiş Dönemi, Halk ve Divan Edebiyatı Şair-Eser Atlası • AYT Tarih-1 Fasikülü: Osmanlı Devlet Teşkilatı, Toprak Sistemi ve Islahatlar • AYT Coğrafya-1 Fasikülü: Nüfus Politikaları ve Şehirlerin Fonksiyonları koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_ayt_say_w11",
@@ -343,8 +373,8 @@
             "displayName": "YKS AYT Sayısal — 11. Hafta Alan Kamp Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_ayt_say_w11.zip",
             "contentVersion": 1,
-            "sha256": "91463e5e3e7508fa8bbbf4511f3d88a8a53691f58601d6e2f7755a81348a0d84",
-            "sizeBytes": 51408,
+            "sha256": "6f56e4f6cb198db4d845c1e2e96f7cc5154c740aa9078b1ae834c9324339b5e4",
+            "sizeBytes": 51415,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -353,7 +383,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yks_ayt_say",
-            "summaryTr": "11. Hafta Sınav Paketi: AYT Matematik Fasikülü: Trigonometri Toplam-Fark, Yarım Açı ve Denklemler • AYT Fizik Fasikülü: İtme-Momentum, Çarpışmalar, Tork ve Denge • AYT Kimya Fasikülü: Tepkime Entalpisi, Hız ve Kimyasal Denge • AYT Biyoloji Fasikülü: Dolaşım, Solunum, Üriner Sistem ve Ekoloji koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri."
+            "summaryTr": "11. Hafta Sınav Paketi: AYT Matematik Fasikülü: Trigonometri Toplam-Fark, Yarım Açı ve Denklemler • AYT Fizik Fasikülü: İtme-Momentum, Çarpışmalar, Tork ve Denge • AYT Kimya Fasikülü: Tepkime Entalpisi, Hız ve Kimyasal Denge • AYT Biyoloji Fasikülü: Dolaşım, Solunum, Üriner Sistem ve Ekoloji koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_ayt_soz_w11",
@@ -365,8 +397,8 @@
             "displayName": "YKS AYT Sözel — 11. Hafta Alan Kamp Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_ayt_soz_w11.zip",
             "contentVersion": 1,
-            "sha256": "a5c288bb01f768dc5c087a40ca5b51a1cac8e3a49d571aba9d6a540ab6ad9c0a",
-            "sizeBytes": 59601,
+            "sha256": "91f7cfad43139949a35727079040c922329dbcb4f8adf0071edc49e1bcf74bee",
+            "sizeBytes": 59560,
             "notesCount": 5,
             "examsCount": 2,
             "strategiesCount": 5,
@@ -375,7 +407,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yks_ayt_soz",
-            "summaryTr": "11. Hafta Sınav Paketi: AYT Sözel Edebiyat Fasikülü: Divan Şiiri Akımları, Mesneviler ve Nesir • AYT Sözel Tarih-1 & 2 Fasikülü: Osmanlı Eyalet, Ordu ve Antlaşmalar Kronolojisi • AYT Sözel Coğrafya-1 & 2 Fasikülü: Türkiye'de Tarım, Madenler ve Enerji • AYT Sözel Felsefe Grubu Fasikülü: Psikoloji Süreçleri, Öğrenme ve Savunma koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri."
+            "summaryTr": "11. Hafta Sınav Paketi: AYT Sözel Edebiyat Fasikülü: Divan Şiiri Akımları, Mesneviler ve Nesir • AYT Sözel Tarih-1 & 2 Fasikülü: Osmanlı Eyalet, Ordu ve Antlaşmalar Kronolojisi • AYT Sözel Coğrafya-1 & 2 Fasikülü: Türkiye'de Tarım, Madenler ve Enerji • AYT Sözel Felsefe Grubu Fasikülü: Psikoloji Süreçleri, Öğrenme ve Savunma koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_tyt_w11",
@@ -387,17 +421,19 @@
             "displayName": "YKS TYT — 11. Hafta Kamp & Mini Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_tyt_w11.zip",
             "contentVersion": 1,
-            "sha256": "c11566a6dfc53f3e55cc57f5e5bd7a5e4784670996b432e7a0717f3625578b7e",
-            "sizeBytes": 65513,
-            "notesCount": 7,
+            "sha256": "6f808d561849dc3c38590d6cc0628000d9a729bc77eda90f78c240c6474c26af",
+            "sizeBytes": 77889,
+            "notesCount": 10,
             "examsCount": 2,
-            "strategiesCount": 7,
+            "strategiesCount": 10,
             "weekNumbers": [
                 11
             ],
             "termNumber": 1,
             "trackId": "exam_yks_tyt",
-            "summaryTr": "11. Hafta Sınav Paketi: TYT Türkçe Kamp Fasikülü: Paragraf Ana Düşünce, Yapı ve Çeldirici Anatomisi • TYT Matematik Kamp Fasikülü: Üslü ve Köklü Sayılar ÖSYM Kalıpları • TYT Geometri Kamp Fasikülü: Dik Üçgen, Öklid ve Katlama Soruları • TYT Fizik Kamp Fasikülü: Newton Yasaları, Sürtünme ve Mekanik Enerji koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri."
+            "summaryTr": "11. Hafta Sınav Paketi: TYT Türkçe Kamp Fasikülü: Paragraf Ana Düşünce, Yapı ve Çeldirici Anatomisi • TYT Matematik Kamp Fasikülü: Üslü ve Köklü Sayılar ÖSYM Kalıpları • TYT Geometri Kamp Fasikülü: Dik Üçgen, Öklid ve Katlama Soruları • TYT Fizik Kamp Fasikülü: Newton Yasaları, Sürtünme ve Mekanik Enerji koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_ydt_w11",
@@ -409,8 +445,8 @@
             "displayName": "YKS YDT İngilizce — 11. Hafta Kamp & Mini Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_ydt_w11.zip",
             "contentVersion": 1,
-            "sha256": "4bd2b26e9bb9292f6025ac2d51577c9b82ca932f8146ff4b71f9d4c6a60df725",
-            "sizeBytes": 56056,
+            "sha256": "e3e59c8cf89a5225fb738293455045c19f35c7987749f27849bf4fdd4b45daf9",
+            "sizeBytes": 56381,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -419,7 +455,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yks_ydt",
-            "summaryTr": "11. Hafta Sınav Paketi: YDT Grammar Fasikülü: Conjunctions, Transitions, Relative & Noun Clauses • YDT Grammar Fasikülü: Zaman Uyumu (Tenses), Past Modals ve Passive Voice • YDT Vocabulary & Cloze Fasikülü: Akademik Kelimeler ve Phrasal Verbs • YDT Skills Fasikülü: Sentence Completion & Çeviri Hız Taktikleri koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri."
+            "summaryTr": "11. Hafta Sınav Paketi: YDT Grammar Fasikülü: Conjunctions, Transitions, Relative & Noun Clauses • YDT Grammar Fasikülü: Zaman Uyumu (Tenses), Past Modals ve Passive Voice • YDT Vocabulary & Cloze Fasikülü: Akademik Kelimeler ve Phrasal Verbs • YDT Skills Fasikülü: Sentence Completion & Çeviri Hız Taktikleri koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_01_w12",
@@ -431,8 +469,8 @@
             "displayName": "1. Sınıf — 12. Hafta Eğlenceli Ders & Etkinlik Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_01_w12.zip",
             "contentVersion": 1,
-            "sha256": "04626d51675164769abb85d9343646689dd4294e43f4928b789474ed5c0d0792",
-            "sizeBytes": 26198,
+            "sha256": "daaa2b1cb4b9dcdd73e35a3c19e271f975f9f6a320f5bf746316c96b0f39d767",
+            "sizeBytes": 27636,
             "notesCount": 3,
             "examsCount": 2,
             "strategiesCount": 3,
@@ -441,7 +479,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_01",
-            "summaryTr": "12. Hafta Eğlenceli Ders Paketi: 4. Harf Grubu (Z, Ç, G, Ş, C, P) ile Akıcı Kelime ve Cümle Okuma • 20'ye Kadar Doğal Sayılarla Toplama ve 10'a Tamamlama • Evimizde Kaynakları Özenli Kullanma ve Ev Güvenliği renkli konu özetleri ve neşeli mini etkinlik soruları."
+            "summaryTr": "12. Hafta Eğlenceli Ders Paketi: 4. Harf Grubu (Z, Ç, G, Ş, C, P) ile Akıcı Kelime ve Cümle Okuma • 20'ye Kadar Doğal Sayılarla Toplama ve 10'a Tamamlama • Evimizde Kaynakları Özenli Kullanma ve Ev Güvenliği renkli konu özetleri ve neşeli mini etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_02_w12",
@@ -453,8 +493,8 @@
             "displayName": "2. Sınıf — 12. Hafta Eğlenceli Ders & Etkinlik Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_02_w12.zip",
             "contentVersion": 1,
-            "sha256": "2aa93c6e91880f0d60b0c6bd3ba49394d61eb4f65877dec08c99a5e01874b9cd",
-            "sizeBytes": 29785,
+            "sha256": "460e485579e2fbfbc96d69f7fee165f1e2a833090e237920ad540b40a78f558e",
+            "sizeBytes": 30051,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -463,7 +503,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_02",
-            "summaryTr": "12. Hafta Eğlenceli Ders Paketi: Anlamlı ve Kurallı Cümle Oluşturma • Zihinden Toplama-Çıkarma ve İki İşlemli Problemler • Akrabalık İlişkileri, Ev Adresi ve Planlı Yaşam • In the Classroom (Sınıf Yönergeleri) renkli konu özetleri ve 3 şıklı mini etkinlik soruları."
+            "summaryTr": "12. Hafta Eğlenceli Ders Paketi: Anlamlı ve Kurallı Cümle Oluşturma • Zihinden Toplama-Çıkarma ve İki İşlemli Problemler • Akrabalık İlişkileri, Ev Adresi ve Planlı Yaşam • In the Classroom (Sınıf Yönergeleri) renkli konu özetleri ve 3 şıklı mini etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_03_w12",
@@ -475,8 +517,8 @@
             "displayName": "3. Sınıf — 12. Hafta Eğlenceli Ders & Etkinlik Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_03_w12.zip",
             "contentVersion": 1,
-            "sha256": "78648279187280e9e120af78c931f816bba875359b276c8ff02abe36bb9736e1",
-            "sizeBytes": 39708,
+            "sha256": "c9741e22acbf7c46388c73038a0ba34411e77bb18da9fce8f9d5bf55d197cf7c",
+            "sizeBytes": 40055,
             "notesCount": 5,
             "examsCount": 2,
             "strategiesCount": 5,
@@ -485,7 +527,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_03",
-            "summaryTr": "12. Hafta Eğlenceli Ders Paketi: Hikâye Unsurları, Ana Fikir ve Ana Duygu • Üç Basamaklı Çarpma ve Kısa Yoldan Çarpma Problemleri • Varlıkların Hareket Özellikleri ve İtme-Çekme Kuvveti • Komşuluk İlişkileri, Ev Krokisi ve Bütçe Tasarrufu • People I Love (Adjectives & Can/Can't) konu özetleri ve etkinlik soruları."
+            "summaryTr": "12. Hafta Eğlenceli Ders Paketi: Hikâye Unsurları, Ana Fikir ve Ana Duygu • Üç Basamaklı Çarpma ve Kısa Yoldan Çarpma Problemleri • Varlıkların Hareket Özellikleri ve İtme-Çekme Kuvveti • Komşuluk İlişkileri, Ev Krokisi ve Bütçe Tasarrufu • People I Love (Adjectives & Can/Can't) konu özetleri ve etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_04_w12",
@@ -497,8 +541,8 @@
             "displayName": "4. Sınıf — 12. Hafta Eğlenceli Ders & Etkinlik Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_04_w12.zip",
             "contentVersion": 1,
-            "sha256": "a8e4f71ace9bdfdda90f0c5cca4ccb75d311be9c96f327473e1dfa9671d66139",
-            "sizeBytes": 42859,
+            "sha256": "2d2f718dd4f62081f56e993a5a7f4004b8dff4d778932bbccaca283bd6e6e4d6",
+            "sizeBytes": 43414,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -507,7 +551,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_04",
-            "summaryTr": "12. Hafta Eğlenceli Ders Paketi: Ünlü-Ünsüz Uyumları, Kök ve Ekler • Çok Basamaklı Çarpma, Bölme ve Dört İşlem Problemleri • Kuvvetin Etkileri ve Mıknatıslar • Yönler, Kroki, Hava Olayları ve Doğal Afetler • Cartoon Characters • İmanın ve İslam'ın Şartları ders özetleri ve etkinlik testleri."
+            "summaryTr": "12. Hafta Eğlenceli Ders Paketi: Ünlü-Ünsüz Uyumları, Kök ve Ekler • Çok Basamaklı Çarpma, Bölme ve Dört İşlem Problemleri • Kuvvetin Etkileri ve Mıknatıslar • Yönler, Kroki, Hava Olayları ve Doğal Afetler • Cartoon Characters • İmanın ve İslam'ın Şartları ders özetleri ve etkinlik testleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_05_w12",
@@ -519,8 +565,8 @@
             "displayName": "grade_05 — 12. Hafta Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_05_w12.zip",
             "contentVersion": 1,
-            "sha256": "dd219d914544b3f5c143570a2abc635439147dd96339da3455a07d1a08a2ee95",
-            "sizeBytes": 52167,
+            "sha256": "b66e8aec0d5fae77627fa20c64d22633c51440dcaaf6da191d1a389c022e8f79",
+            "sizeBytes": 52636,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -529,7 +575,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_05",
-            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türkçe: Sözcükte Yapı — Kök, Yapım Ekleri ve Çekim Ekleri • Matematik: Parantezli İşlemler, Zihinden Stratejiler ve Dört İşlem • Fen Bilimleri: Hücrenin Kısımları, Canlıların Sınıflandırılması ve Destek-Hareket • Sosyal Bilgiler: İlimizin Göreceli Konumu, Doğal-Beşerî Unsurlar ve Afet Bilinci konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türkçe: Sözcükte Yapı — Kök, Yapım Ekleri ve Çekim Ekleri • Matematik: Parantezli İşlemler, Zihinden Stratejiler ve Dört İşlem • Fen Bilimleri: Hücrenin Kısımları, Canlıların Sınıflandırılması ve Destek-Hareket • Sosyal Bilgiler: İlimizin Göreceli Konumu, Doğal-Beşerî Unsurlar ve Afet Bilinci konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_06_w12",
@@ -541,8 +589,8 @@
             "displayName": "grade_06 — 12. Hafta Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_06_w12.zip",
             "contentVersion": 1,
-            "sha256": "04e0224c00fd7f6e094d3e836242c7f8c4e8790906ef19db0daa7544d88b6550",
-            "sizeBytes": 50518,
+            "sha256": "fa3e4a782c82f273928531008397ec9e709d558105b16d3b6991730de439ee37",
+            "sizeBytes": 51109,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -551,7 +599,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_06",
-            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türkçe: İsim Çekim Ekleri, İsim ve Sıfat Tamlamaları • Matematik: Tam Sayılar, Sayı Doğrusunda Sıralama ve Mutlak Değer • Fen Bilimleri: Bileşke Kuvvet, Dengelenmiş Kuvvetler ve Sabit Sürat • Sosyal Bilgiler: Coğrafi Konum, Türkiye Fiziki Haritası ve 3 İklim Tipi konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türkçe: İsim Çekim Ekleri, İsim ve Sıfat Tamlamaları • Matematik: Tam Sayılar, Sayı Doğrusunda Sıralama ve Mutlak Değer • Fen Bilimleri: Bileşke Kuvvet, Dengelenmiş Kuvvetler ve Sabit Sürat • Sosyal Bilgiler: Coğrafi Konum, Türkiye Fiziki Haritası ve 3 İklim Tipi konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_07_w12",
@@ -563,8 +613,8 @@
             "displayName": "grade_07 — 12. Hafta Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_07_w12.zip",
             "contentVersion": 1,
-            "sha256": "6bd2f54bf8225ccd6981b7aab853c9f6fd7d960afba29fd078c93deebd0b3649",
-            "sizeBytes": 59275,
+            "sha256": "7346c5b8430079986dcd089a659f87882aff99a65fc14ac0410477b0d5e5d2ca",
+            "sizeBytes": 60650,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -573,7 +623,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_07",
-            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türkçe: Ek Fiilin İki Görevi ve Fiillerde Yapı (Basit, Türemiş, Birleşik) • Matematik: Cebirsel İfadelerle Toplama-Çıkarma-Çarpma ve Sayı Örüntüleri • Fen Bilimleri: Kütle-Ağırlık, Fiziksel Anlamda İş, Kinetik ve Potansiyel Enerji • Sosyal Bilgiler: Türkiye'de Nüfus Dağılışı, Nüfus Piramitleri ve Göç Türleri konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türkçe: Ek Fiilin İki Görevi ve Fiillerde Yapı (Basit, Türemiş, Birleşik) • Matematik: Cebirsel İfadelerle Toplama-Çıkarma-Çarpma ve Sayı Örüntüleri • Fen Bilimleri: Kütle-Ağırlık, Fiziksel Anlamda İş, Kinetik ve Potansiyel Enerji • Sosyal Bilgiler: Türkiye'de Nüfus Dağılışı, Nüfus Piramitleri ve Göç Türleri konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_08_w12",
@@ -585,8 +637,8 @@
             "displayName": "grade_08 — 12. Hafta Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_08_w12.zip",
             "contentVersion": 1,
-            "sha256": "edb4636fc4be0ef4855d3d43608629f6279c3e57abd75c05f29621529727fa72",
-            "sizeBytes": 60359,
+            "sha256": "eabde0ce5719d73a2b4080d7a2c8da736b12b4f03fd70a576e45b47d3d90fce2",
+            "sizeBytes": 61081,
             "notesCount": 6,
             "examsCount": 3,
             "strategiesCount": 6,
@@ -595,7 +647,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_08",
-            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türkçe: Paragrafta Ana Düşünce, Yardımcı Düşünce ve Yapı Unsurları • Matematik: Kareköklü İfadelerle Dört İşlem, Doğal Sayı Yapan Çarpanlar ve Gerçek Sayılar • Fen Bilimleri: Katı, Sıvı ve Açık Hava (Gaz) Basıncı İlkeleri ve Uygulamaları • T.C. İnkılap Tarihi: Milli Mücadele Cepheleri, Mudanya Ateşkesi ve Lozan Antlaşması konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türkçe: Paragrafta Ana Düşünce, Yardımcı Düşünce ve Yapı Unsurları • Matematik: Kareköklü İfadelerle Dört İşlem, Doğal Sayı Yapan Çarpanlar ve Gerçek Sayılar • Fen Bilimleri: Katı, Sıvı ve Açık Hava (Gaz) Basıncı İlkeleri ve Uygulamaları • T.C. İnkılap Tarihi: Milli Mücadele Cepheleri, Mudanya Ateşkesi ve Lozan Antlaşması konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_09_w12",
@@ -607,8 +661,8 @@
             "displayName": "grade_09 — 12. Hafta Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_09_w12.zip",
             "contentVersion": 1,
-            "sha256": "6050d102faca30786714580f2925267718291863bda2ac925378ef0a6377eeff",
-            "sizeBytes": 64979,
+            "sha256": "9e68f7fc5eeb08added9c3f2d3bd147e9ae59cf439e022431a2e86ccb5472676",
+            "sizeBytes": 67381,
             "notesCount": 8,
             "examsCount": 3,
             "strategiesCount": 8,
@@ -617,7 +671,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_09",
-            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türk Dili ve Edebiyatı: Nazım Birimi, Ölçü, Kafiye-Redif, Söz Sanatları ve Sıfatlar • Matematik: Bölünebilme Kuralları, Birinci Dereceden Denklemler, Eşitsizlikler ve Mutlak Değer • Fizik: Durgun Sıvı Basıncı, Açık Hava Basıncı, Bernoulli İlkesi ve Kaldırma Kuvveti • Kimya: Atom Modelleri, Atom Altı Tanecikler ve İzotop-İzoton-İzobar-İzoelektronik konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türk Dili ve Edebiyatı: Nazım Birimi, Ölçü, Kafiye-Redif, Söz Sanatları ve Sıfatlar • Matematik: Bölünebilme Kuralları, Birinci Dereceden Denklemler, Eşitsizlikler ve Mutlak Değer • Fizik: Durgun Sıvı Basıncı, Açık Hava Basıncı, Bernoulli İlkesi ve Kaldırma Kuvveti • Kimya: Atom Modelleri, Atom Altı Tanecikler ve İzotop-İzoton-İzobar-İzoelektronik konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_10_w12",
@@ -629,8 +685,8 @@
             "displayName": "grade_10 — 12. Hafta Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_10_w12.zip",
             "contentVersion": 1,
-            "sha256": "463cde3b72a8deae5103d11dc3c6530d2b485aeff7438cd15031016c7127605a",
-            "sizeBytes": 69185,
+            "sha256": "4d91a8a6fd9b4b8958e622f562c9bd536cc5292b54ca7a18429541aff921610e",
+            "sizeBytes": 69981,
             "notesCount": 8,
             "examsCount": 3,
             "strategiesCount": 8,
@@ -639,7 +695,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_10",
-            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türk Dili ve Edebiyatı: Şiir Geleneği (İslamiyet Öncesi, Geçiş Dönemi, Halk-Divan) ve İsim Tamlamaları • Matematik: Fonksiyon Türleri (Bire Bir, Örten, Birim, Sabit, Doğrusal), Bileşke ve Ters Fonksiyon • Fizik: Basınç, Pascal-Bernoulli İlkeleri ve Arşimet Kaldırma Kuvveti Uygulamaları • Kimya: Kimyasal Tepkime Türleri, Sınırlayıcı Bileşen (Artan Madde) ve Yüzde Verim konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türk Dili ve Edebiyatı: Şiir Geleneği (İslamiyet Öncesi, Geçiş Dönemi, Halk-Divan) ve İsim Tamlamaları • Matematik: Fonksiyon Türleri (Bire Bir, Örten, Birim, Sabit, Doğrusal), Bileşke ve Ters Fonksiyon • Fizik: Basınç, Pascal-Bernoulli İlkeleri ve Arşimet Kaldırma Kuvveti Uygulamaları • Kimya: Kimyasal Tepkime Türleri, Sınırlayıcı Bileşen (Artan Madde) ve Yüzde Verim konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_11_w12",
@@ -651,8 +709,8 @@
             "displayName": "grade_11 — 12. Hafta Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_11_w12.zip",
             "contentVersion": 1,
-            "sha256": "5386810ae602539c78b27cf664f3dd67e4f866201d002d0413c9e945f79b72f4",
-            "sizeBytes": 73383,
+            "sha256": "009c18769208337ca2b59295bcfda0bf02343fc249a45c4ca355abc0cb986848",
+            "sizeBytes": 74239,
             "notesCount": 8,
             "examsCount": 3,
             "strategiesCount": 8,
@@ -661,7 +719,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_11",
-            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türk Dili ve Edebiyatı: Tanzimat'tan Millî Edebiyat'a Şiir Anlayışları ve Cümlenin Ögeleri • Matematik: Analitik Geometri — İki Nokta Uzaklığı, Eğim, Doğru Denklemleri ve Uzaklık Formülleri • Fizik: Bir ve İki Boyutta Sabit İvmeli Hareket — Serbest Düşme, Yatay ve Eğik Atış • Kimya: İdeal Gaz Denklemi, Kinetik Teori, Kısmi Basınç, Buhar Üstü Gaz ve Gerçek Gazlar konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Türk Dili ve Edebiyatı: Tanzimat'tan Millî Edebiyat'a Şiir Anlayışları ve Cümlenin Ögeleri • Matematik: Analitik Geometri — İki Nokta Uzaklığı, Eğim, Doğru Denklemleri ve Uzaklık Formülleri • Fizik: Bir ve İki Boyutta Sabit İvmeli Hareket — Serbest Düşme, Yatay ve Eğik Atış • Kimya: İdeal Gaz Denklemi, Kinetik Teori, Kısmi Basınç, Buhar Üstü Gaz ve Gerçek Gazlar konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "grade_12_w12",
@@ -673,8 +733,8 @@
             "displayName": "grade_12 — 12. Hafta Paketi",
             "relativeZipPath": "years/2026-2027/packs/grade_12_w12.zip",
             "contentVersion": 1,
-            "sha256": "75f7cdb0878d536d36cef0bdebcde978dbdcdfe3498b8a1124d489648d2a58d7",
-            "sizeBytes": 79722,
+            "sha256": "077b6cd524dcaf4d7b72bdf26c76186c608f89ebddc16c2b73426f20b0fb42e9",
+            "sizeBytes": 80322,
             "notesCount": 8,
             "examsCount": 3,
             "strategiesCount": 8,
@@ -683,7 +743,9 @@
             ],
             "termNumber": 1,
             "trackId": "grade_12",
-            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Matematik: Toplam-Fark Formülleri, İki Kat (Yarım) Açı ve Trigonometrik Denklemler • Fizik: İtme-Çizgisel Momentum, Çarpışmalar, Tork-Denge ve Basit Makineler • Kimya: Tepkime Entalpisi (Hess Yasası), Tepkime Hızı, Kimyasal Denge ve Le Chatelier • Biyoloji: İnsan Fizyolojisi (Dolaşım, Solunum, Üriner Sistem) ve Komünite-Popülasyon Ekolojisi konu anlatım fasikülleri, çalışma rehberi ve yazılı provası."
+            "summaryTr": "12. Hafta Ders & Yazılı Paketi: Matematik: Toplam-Fark Formülleri, İki Kat (Yarım) Açı ve Trigonometrik Denklemler • Fizik: İtme-Çizgisel Momentum, Çarpışmalar, Tork-Denge ve Basit Makineler • Kimya: Tepkime Entalpisi (Hess Yasası), Tepkime Hızı, Kimyasal Denge ve Le Chatelier • Biyoloji: İnsan Fizyolojisi (Dolaşım, Solunum, Üriner Sistem) ve Komünite-Popülasyon Ekolojisi konu anlatım fasikülleri, çalışma rehberi ve yazılı provası.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_lgs_w12",
@@ -695,8 +757,8 @@
             "displayName": "exam_lgs — 12. Hafta Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_lgs_w12.zip",
             "contentVersion": 1,
-            "sha256": "83a6d247ec4e989ab70dd86be5359fc9d68f18401db1a17b4ac823f061039951",
-            "sizeBytes": 51932,
+            "sha256": "0e0ea6de87eb1115bd3a22d15028fdd15eb06a6d01b4e1b95eebba0698f16b93",
+            "sizeBytes": 54117,
             "notesCount": 6,
             "examsCount": 2,
             "strategiesCount": 6,
@@ -705,7 +767,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_lgs",
-            "summaryTr": "12. Hafta Sınav Paketi: Türkçe: LGS Yeni Nesil Paragraf Kurgusu, Çıkarım ve Sözel Mantık İpuçları • Matematik: LGS Yeni Nesil Kareköklü Uzunluk, Alan ve Yaklaşık Değer Kurguları • Fen Bilimleri: LGS Deney Düzeneği, Grafik Okuma ve Bileşik Basınç Kurguları • T.C. İnkılap Tarihi: LGS Cepheler, Diplomasi ve Tam Bağımsızlık Çıkarımları koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri."
+            "summaryTr": "12. Hafta Sınav Paketi: Türkçe: LGS Yeni Nesil Paragraf Kurgusu, Çıkarım ve Sözel Mantık İpuçları • Matematik: LGS Yeni Nesil Kareköklü Uzunluk, Alan ve Yaklaşık Değer Kurguları • Fen Bilimleri: LGS Deney Düzeneği, Grafik Okuma ve Bileşik Basınç Kurguları • T.C. İnkılap Tarihi: LGS Cepheler, Diplomasi ve Tam Bağımsızlık Çıkarımları koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yds_w12",
@@ -717,8 +781,8 @@
             "displayName": "YDS İngilizce — 12. Hafta Akademik Kamp, Fasikül & Mini Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yds_w12.zip",
             "contentVersion": 1,
-            "sha256": "dee0c8f2b49d3e48109976fee7100f39fce62e9ece26d44f2bc8bea14942beeb",
-            "sizeBytes": 57844,
+            "sha256": "5e3cca197926da4e518c7906f0f385739927dff00b65e5cd820def0375f3ecdd",
+            "sizeBytes": 57560,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -727,7 +791,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yds",
-            "summaryTr": "12. Hafta YDS Akademik İngilizce Paketi: Inversion, Emphatic Constructions & Correlative Conjunctions • Reduced Relative/Adverbial Clauses (Participle Clauses) & Prepositional Collocations • Academic Discourse Coherence, Restatement & Paragraph Completion • Academic Reading Comprehension & Complex Syntactic Translation koç stratejileri, fasikül ders notları ve YDT paketinden %100 farklı 12 özgün 5 şıklı YDS sorusu."
+            "summaryTr": "12. Hafta YDS Akademik İngilizce Paketi: Inversion, Emphatic Constructions & Correlative Conjunctions • Reduced Relative/Adverbial Clauses (Participle Clauses) & Prepositional Collocations • Academic Discourse Coherence, Restatement & Paragraph Completion • Academic Reading Comprehension & Complex Syntactic Translation koç stratejileri, fasikül ders notları ve YDT paketinden %100 farklı 12 özgün 5 şıklı YDS sorusu.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_ayt_ea_w12",
@@ -739,8 +805,8 @@
             "displayName": "YKS AYT Eşit Ağırlık — 12. Hafta Kamp, Fasikül & Mini Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_ayt_ea_w12.zip",
             "contentVersion": 1,
-            "sha256": "ef0108ab8c3453960c9c8794e9a81891e82bdd39a3722c2dc71e45fe6b50f32a",
-            "sizeBytes": 55658,
+            "sha256": "04963b0cff23552321920d1734bb22fc38b5e31c1f61041f193c441d3187fb4a",
+            "sizeBytes": 55713,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -749,7 +815,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yks_ayt_ea",
-            "summaryTr": "2026-2027 eğitim yılı 12. hafta YKS AYT Eşit Ağırlık paketi; AYT Matematik (Trigonometri, Logaritma, Diziler), Türk Dili ve Edebiyatı (İslamiyet Öncesi, Halk ve Divan Edebiyatı), Tarih-1 (Osmanlı Tarihi ve Kültür-Medeniyet) ve Coğrafya-1 (Nüfus Politikaları ve Şehir Fonksiyonları) ders özetlerini ve 2 adet 5 şıklı AYT EA denemesini içerir."
+            "summaryTr": "2026-2027 eğitim yılı 12. hafta YKS AYT Eşit Ağırlık paketi; AYT Matematik (Trigonometri, Logaritma, Diziler), Türk Dili ve Edebiyatı (İslamiyet Öncesi, Halk ve Divan Edebiyatı), Tarih-1 (Osmanlı Tarihi ve Kültür-Medeniyet) ve Coğrafya-1 (Nüfus Politikaları ve Şehir Fonksiyonları) ders özetlerini ve 2 adet 5 şıklı AYT EA denemesini içerir.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_ayt_say_w12",
@@ -761,8 +829,8 @@
             "displayName": "YKS AYT Sayısal — 12. Hafta Kamp, Fasikül & Mini Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_ayt_say_w12.zip",
             "contentVersion": 1,
-            "sha256": "16f8ab9e269211a16919873c514f69c679347fc81afbe9c631ad8a46417745bf",
-            "sizeBytes": 56843,
+            "sha256": "3127f936e41dd8cd0fea186f6c5d1f19f661da2dc4c65d70702ce6031d07c43e",
+            "sizeBytes": 56883,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -771,7 +839,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yks_ayt_say",
-            "summaryTr": "12. Hafta Sınav Paketi: AYT Matematik Trigonometrik Özdeşlikler, Toplam-Fark, İki Kat Açı ve Denklemler • AYT Fizik İş-Enerji, İtme-Momentum, Tork ve Denge • AYT Kimya Entalpi-Hess Yasası, Tepkime Hızı ve Kimyasal Denge • AYT Biyoloji Dolaşım, Solunum, Üriner Sistem ve Ekoloji koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri."
+            "summaryTr": "12. Hafta Sınav Paketi: AYT Matematik Trigonometrik Özdeşlikler, Toplam-Fark, İki Kat Açı ve Denklemler • AYT Fizik İş-Enerji, İtme-Momentum, Tork ve Denge • AYT Kimya Entalpi-Hess Yasası, Tepkime Hızı ve Kimyasal Denge • AYT Biyoloji Dolaşım, Solunum, Üriner Sistem ve Ekoloji koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_ayt_soz_w12",
@@ -783,8 +853,8 @@
             "displayName": "YKS AYT Sözel — 12. Hafta Kamp, Fasikül & Mini Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_ayt_soz_w12.zip",
             "contentVersion": 1,
-            "sha256": "e78b7d64db0c44f1d80da2bfd52cc375ca38ae782482162c0a0652dc1b90b46c",
-            "sizeBytes": 58069,
+            "sha256": "8a8fb024636c8669e9574da64992b18cf83bd8f02dfa7c6c406dc5159a908852",
+            "sizeBytes": 58126,
             "notesCount": 5,
             "examsCount": 2,
             "strategiesCount": 5,
@@ -793,7 +863,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yks_ayt_soz",
-            "summaryTr": "2026-2027 eğitim yılı 12. hafta YKS AYT Sözel paketi; Türk Dili ve Edebiyatı (Divan Şiiri Nazım Biçimleri ve Yüzyıllar), Tarih-1/2 (Osmanlı Devlet Teşkilatı ve Dönemleri), Coğrafya-1/2 (Türkiye'de Tarım, Hayvancılık, Madenler ve Enerji), Felsefe Grubu (Psikolojinin Temel Süreçleri, Öğrenme ve Bellek) ve Din Kültürü (Anadolu'nun İslamlaşması ve Mutasavvıflar) özetlerini ve 2 adet 5 şıklı AYT Sözel denemesini içerir."
+            "summaryTr": "2026-2027 eğitim yılı 12. hafta YKS AYT Sözel paketi; Türk Dili ve Edebiyatı (Divan Şiiri Nazım Biçimleri ve Yüzyıllar), Tarih-1/2 (Osmanlı Devlet Teşkilatı ve Dönemleri), Coğrafya-1/2 (Türkiye'de Tarım, Hayvancılık, Madenler ve Enerji), Felsefe Grubu (Psikolojinin Temel Süreçleri, Öğrenme ve Bellek) ve Din Kültürü (Anadolu'nun İslamlaşması ve Mutasavvıflar) özetlerini ve 2 adet 5 şıklı AYT Sözel denemesini içerir.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_tyt_w12",
@@ -805,8 +877,8 @@
             "displayName": "YKS TYT — 12. Hafta Kamp, Fasikül & Mini Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_tyt_w12.zip",
             "contentVersion": 1,
-            "sha256": "2a51648ab0dc7de2e0f9a26532506aec1b1c46be04115069057c64b02c7c658e",
-            "sizeBytes": 89920,
+            "sha256": "7505414fa89929a9e4c3db5a6dd89c504c13292cb5321f2858cf2eadf52a71ec",
+            "sizeBytes": 89939,
             "notesCount": 10,
             "examsCount": 2,
             "strategiesCount": 10,
@@ -815,7 +887,9 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yks_tyt",
-            "summaryTr": "12. Hafta Sınav Paketi: Ses Bilgisi ve Ses Olayları • Çarpanlara Ayırma ve Oran-Orantı • Üçgende Açıortay, Kenarortay, Benzerlik ve Alan • TYT Fizik Hareket, Newton Yasaları ve Enerji koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri."
+            "summaryTr": "12. Hafta Sınav Paketi: Ses Bilgisi ve Ses Olayları • Çarpanlara Ayırma ve Oran-Orantı • Üçgende Açıortay, Kenarortay, Benzerlik ve Alan • TYT Fizik Hareket, Newton Yasaları ve Enerji koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         },
         {
             "packId": "exam_yks_ydt_w12",
@@ -827,8 +901,8 @@
             "displayName": "YKS YDT İngilizce — 12. Hafta Kamp, Fasikül & Mini Deneme Paketi",
             "relativeZipPath": "years/2026-2027/packs/exam_yks_ydt_w12.zip",
             "contentVersion": 1,
-            "sha256": "cd4853e7649b2673a84bb616a48f35a56b86917c18e0ce75b132da91d6dece5e",
-            "sizeBytes": 50115,
+            "sha256": "790ae0062d56115d14b2ef9fcec8eb12a2d62bb053abd81b8a3d89082d4a38a7",
+            "sizeBytes": 49940,
             "notesCount": 4,
             "examsCount": 2,
             "strategiesCount": 4,
@@ -837,7 +911,465 @@
             ],
             "termNumber": 1,
             "trackId": "exam_yks_ydt",
-            "summaryTr": "12. Hafta YKS YDT İngilizce Paketi: Adverbial Clauses of Contrast, Cause & Condition • Relative Clauses, Preposition + Which/Whom & Noun Clauses • Sentence Completion & Cause-Contrast Coherence • English-Turkish & Turkish-English Translation Techniques koç stratejileri, fasikül ders notları ve 12 özgün 5 şıklı YDT İngilizce sorusu."
+            "summaryTr": "12. Hafta YKS YDT İngilizce Paketi: Adverbial Clauses of Contrast, Cause & Condition • Relative Clauses, Preposition + Which/Whom & Noun Clauses • Sentence Completion & Cause-Contrast Coherence • English-Turkish & Turkish-English Translation Techniques koç stratejileri, fasikül ders notları ve 12 özgün 5 şıklı YDT İngilizce sorusu.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_01_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_01",
+            "displayName": "1. Sınıf — 13. Hafta Eğlenceli Ders & Etkinlik Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_01_w13.zip",
+            "contentVersion": 1,
+            "sha256": "58f9408d50044d038829ab95093c5c895b0cbe2489e824838469ea82bb2df67c",
+            "sizeBytes": 30230,
+            "notesCount": 3,
+            "examsCount": 2,
+            "strategiesCount": 3,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_01",
+            "summaryTr": "13. Hafta Eğlenceli Ders Paketi: 4. Harf Grubu Pekiştirme • 20'ye Kadar Toplama ve Verilmeyen Toplanan • Sağlıklı Hayat: Kişisel Bakım ve Dengeli Beslenme renkli konu özetleri ve 3 şıklı mini etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_02_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_02",
+            "displayName": "2. Sınıf — 13. Hafta Eğlenceli Ders & Etkinlik Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_02_w13.zip",
+            "contentVersion": 1,
+            "sha256": "7da54432b9c41bc4d08827cfd4de869072adc8196028161c740863a940d44334",
+            "sizeBytes": 33037,
+            "notesCount": 4,
+            "examsCount": 2,
+            "strategiesCount": 4,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_02",
+            "summaryTr": "13. Hafta Eğlenceli Ders Paketi: Okuduğunu Anlama ve Soru-Ünlem Cümleleri • İki İşlemli ve Verilmeyenli Problemler • Dengeli Beslenme, Hijyen ve Mevsimlik Giyinme • Unit 4: Numbers (1–10) renkli konu özetleri ve 3 şıklı etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_03_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_03",
+            "displayName": "3. Sınıf — 13. Hafta Eğlenceli Ders & Etkinlik Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_03_w13.zip",
+            "contentVersion": 1,
+            "sha256": "904cb2d78b52b7d3920af5ed78f89778813253097667261c8ab24ce0c61cf073",
+            "sizeBytes": 39007,
+            "notesCount": 5,
+            "examsCount": 2,
+            "strategiesCount": 5,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_03",
+            "summaryTr": "13. Hafta Eğlenceli Ders Paketi: Hikâye Unsurları ve Gerçek-Hayalî İfadeler • Kat İlişkili Çarpma Problemleri • Hareket Güvenliği ve Kuvvetin Etkileri • Bilinçli Tüketici ve Mevsimsel Beslenme • Unit 4: Feelings konu özetleri ve etkinlik soruları.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_04_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_04",
+            "displayName": "4. Sınıf — 13. Hafta Eğlenceli Ders & Etkinlik Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_04_w13.zip",
+            "contentVersion": 1,
+            "sha256": "499fe143a63e6881b636a776354757e47d462198ec4f199f56c76fe9e785c1e4",
+            "sizeBytes": 44084,
+            "notesCount": 6,
+            "examsCount": 3,
+            "strategiesCount": 6,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_04",
+            "summaryTr": "13. Hafta Eğlenceli Ders Paketi: Kök-Ek ve Ses Olayları • Kalanı Yorumlama ve Dört İşlem • Mıknatısların Günlük Kullanımı • Hava Grafiği ve Afet Hazırlığı • Unit 4: Free Time • İmanın ve İslam'ın Şartları ders özetleri ve etkinlik testleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_05_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_05",
+            "displayName": "5. Sınıf — 13. Hafta Ders, Yazılı ve Öykü Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_05_w13.zip",
+            "contentVersion": 1,
+            "sha256": "94a30958eb84867392f277a892f67cee6da9817f7d6931f44155cdf7bd00cfac",
+            "sizeBytes": 56183,
+            "notesCount": 6,
+            "examsCount": 3,
+            "strategiesCount": 6,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_05",
+            "summaryTr": "13. Hafta Ders & Yazılı Paketi: Türkçe Sözcükte Yapı Finali • Matematik Parantezli ve Çok Adımlı İşlem Problemleri • Fen Hücreden Organizmaya ve Destek-Hareket Sistemi • Sosyal Anadolu ve Mezopotamya Uygarlıkları • İngilizce Unit 4 My Daily Routine • Din Kültürü Ramazan, Oruç ve Rabbena Duaları konu özetleri, 18 soruluk çalışma testleri ve 40 sayfalık etkileşimli öykü.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_06_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_06",
+            "displayName": "6. Sınıf — 13. Hafta Ders, Yazılı ve Öykü Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_06_w13.zip",
+            "contentVersion": 1,
+            "sha256": "c10337802cc4b7d54a1f6424abce7a9ea87f0d1a3b9c71e70357ba5de13ba027",
+            "sizeBytes": 52280,
+            "notesCount": 6,
+            "examsCount": 3,
+            "strategiesCount": 6,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_06",
+            "summaryTr": "13. Hafta Ders & Yazılı Paketi: Türkçe İsim Tamlamaları ve Çekim Ekleri • Matematik Kesirlerle Dört İşlem Problemleri • Fen Bileşke Kuvvet ve Sabit Sürat • Sosyal Türkiye'nin İklim Tipleri • İngilizce Unit 4 Weather and Emotions • Din Kültürü Namazın Çeşitleri ve Fil Suresi konu özetleri, 18 soruluk çalışma testleri ve 40 sayfalık öykü.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_07_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_07",
+            "displayName": "7. Sınıf — 13. Hafta Ders, Yazılı ve Öykü Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_07_w13.zip",
+            "contentVersion": 1,
+            "sha256": "fc4de7f2866644caa786143504be85990cedbcdd17f61d4821d1278bdaee239d",
+            "sizeBytes": 55704,
+            "notesCount": 6,
+            "examsCount": 3,
+            "strategiesCount": 6,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_07",
+            "summaryTr": "13. Hafta Ders & Yazılı Paketi: Türkçe Ek Fiil ve Fiilde Yapı • Matematik Cebirsel İfadeler ve Sayı Örüntüleri • Fen Kütle-Ağırlık, İş ve Enerji Dönüşümleri • Sosyal Türkiye'de Nüfus ve Göçler • İngilizce Unit 4 Wild Animals • Din Kültürü Hac, Umre, Kurban ve En'am 162 konu özetleri, 18 soruluk çalışma testleri ve 40 sayfalık öykü.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_08_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_08",
+            "displayName": "8. Sınıf — 13. Hafta Ders, Yazılı ve Öykü Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_08_w13.zip",
+            "contentVersion": 1,
+            "sha256": "58803bc7f739d76ecfe94b7a787cab4e84b4ddb90bc78fa3fb37b40bca7eb8ce",
+            "sizeBytes": 57269,
+            "notesCount": 6,
+            "examsCount": 3,
+            "strategiesCount": 6,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_08",
+            "summaryTr": "13. Hafta Ders & Yazılı Paketi: Türkçe Cümlenin Ögeleri • Matematik Kareköklü İşlemler ve Gerçek Sayılar • Fen Periyodik Sistem ve Fiziksel-Kimyasal Değişimler • T.C. İnkılap Tarihi Cepheler, Mudanya ve Lozan • İngilizce Unit 4 On the Phone • Din Kültürü Zekât-Sadaka ve Maun Suresi konu özetleri, 18 soruluk deneme-yazılı testleri ve 40 sayfalık öykü.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_09_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_09",
+            "displayName": "9. Sınıf — 13. Hafta Ders, Yazılı ve Öykü Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_09_w13.zip",
+            "contentVersion": 1,
+            "sha256": "3ca6f7803354857dc3daf59d0a7cc3dc9dcef8ac31dbb2a37b803042d3d095dc",
+            "sizeBytes": 69712,
+            "notesCount": 8,
+            "examsCount": 3,
+            "strategiesCount": 8,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_09",
+            "summaryTr": "13. Hafta 9. Sınıf Paketi: Türk Dili ve Edebiyatı (İleri Söz Sanatları ve Pekiştirme-Küçültme Sıfatları) • Matematik (İki Bilinmeyenli Denklem ve Eşitsizlik Sistemleri) • Fizik (Basınç-Kaldırma Finali) • Kimya (Yeni Ünite: Periyodik Sistem ve Değişimler) • Biyoloji (Yeni Ünite: Hücre ve Organeller) • Tarih (Yeni Ünite: Orta Çağ Dünyası ve Ticaret Yolları) • Coğrafya (Eğim ve CBS) • İngilizce (Unit 3-4 Finali).",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_10_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_10",
+            "displayName": "10. Sınıf — 13. Hafta Ders, Yazılı ve Öykü Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_10_w13.zip",
+            "contentVersion": 1,
+            "sha256": "93982d987abbd08942d768d99cb84d384ea21ba7a563702764694ccf2f04e1fe",
+            "sizeBytes": 68538,
+            "notesCount": 8,
+            "examsCount": 3,
+            "strategiesCount": 8,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_10",
+            "summaryTr": "13. Hafta 10. Sınıf Paketi: Türk Dili ve Edebiyatı (Geçiş Dönemi, Halk-Divan Nazım Şekilleri ve Tamlamalar) • Matematik (Parçalı, Tek-Çift ve Doğrusal Fonksiyonlar) • Fizik (İp Gerilmeli Kaldırma ve Basınç Kuvveti) • Kimya (Stokiyometri ve Saflık Finali) • Biyoloji (Yeni Ünite: Mendel Kalıtımı ve Kan Grupları) • Tarih (Fetret Devri ve Kurumsallaşma Finali) • Coğrafya (Kıyı Tipleri ve Türkiye Yer Şekilleri Finali) • Felsefe (Bilgi Felsefesi Akımları).",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_11_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_11",
+            "displayName": "11. Sınıf — 13. Hafta Ders, Yazılı ve Öykü Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_11_w13.zip",
+            "contentVersion": 1,
+            "sha256": "fa2a13c6a1ae67a98b42eab634126d0a85c5b321473db1c81b4475b64772b968",
+            "sizeBytes": 68722,
+            "notesCount": 8,
+            "examsCount": 3,
+            "strategiesCount": 8,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_11",
+            "summaryTr": "13. Hafta 11. Sınıf Paketi: Türk Dili ve Edebiyatı (Öz Şiir-Millî Edebiyat ve Cümle Vurgusu Finali) • Matematik (Dik Doğrular ve Nokta-Doğru Uzaklığı) • Fizik (Eğik Atış ve Limit Hız Finali) • Kimya (Yeni Ünite: Molarite ve Koligatif Özellikler) • Biyoloji (Kas Kasılması ve İskelet Finali) • Tarih (Lale Devri ve Nizam-ı Cedid) • Coğrafya (Şehir Fonksiyonları ve Yerleşmeler) • Felsefe (İslam ve Skolastik Felsefe).",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "grade_12_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "GRADE",
+            "scopeKey": "grade_12",
+            "displayName": "12. Sınıf — 13. Hafta Ders, Yazılı ve Öykü Paketi",
+            "relativeZipPath": "years/2026-2027/packs/grade_12_w13.zip",
+            "contentVersion": 1,
+            "sha256": "c02634e034aa378f34c3ee5aff33b54b4681f998fe070602dd7102ff216dae9a",
+            "sizeBytes": 70228,
+            "notesCount": 8,
+            "examsCount": 3,
+            "strategiesCount": 8,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "grade_12",
+            "summaryTr": "13. Hafta 12. Sınıf Paketi: Matematik (İki Kat Açı ve Trigonometrik Denklemler Finali) • Fizik (Yeni Ünite: Elektriksel Alan, Potansiyel, Paralel Levha ve Sığaç) • Kimya (Kp-Kc İlişkisi, Qc ve Le Chatelier) • Biyoloji (Solunum Gaz Taşıması ve Nefron-ADH) • Edebiyat (Divan Şairleri ve Nazım Türleri) • Tarih-1 (Divan-ı Hümayun ve Seyfiye-İlmiye-Kalemiye) • Coğrafya-1 (Nüfus Piramitleri ve Politikaları) • İngilizce (Clauses & Reductions).",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "exam_lgs_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "EXAM",
+            "scopeKey": "exam_lgs",
+            "displayName": "LGS — 13. Hafta Sınav Kampı & Mini Deneme Paketi",
+            "relativeZipPath": "years/2026-2027/packs/exam_lgs_w13.zip",
+            "contentVersion": 1,
+            "sha256": "de95e61344a7cfc849144b3ecab8f9ec8b9faaddeaee40b72c4596bfbd0273fe",
+            "sizeBytes": 53929,
+            "notesCount": 6,
+            "examsCount": 2,
+            "strategiesCount": 6,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "exam_lgs",
+            "summaryTr": "13. Hafta Sınav Paketi: Cümlenin Ögeleri-Ara Söz • Kareköklü İfadeler Final Taraması • Periyodik Sistem ve Değişimler • Cepheler-Mudanya-Lozan • Zekât-Sadaka-Maun Suresi • Unit 4 On the Phone koç stratejileri, tam fasikül ders notları ve çözümlü mini branş denemeleri.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "exam_yds_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "EXAM",
+            "scopeKey": "exam_yds",
+            "displayName": "YDS Akademik İngilizce — 13. Hafta Strateji, Fasikül & Mini Deneme Paketi",
+            "relativeZipPath": "years/2026-2027/packs/exam_yds_w13.zip",
+            "contentVersion": 1,
+            "sha256": "00af11bb2cd56a1e57a8c5885dd14f4e989d4b4779d928d6372d60bd78ecf692",
+            "sizeBytes": 57710,
+            "notesCount": 4,
+            "examsCount": 2,
+            "strategiesCount": 4,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "exam_yds",
+            "summaryTr": "2026-2027 eğitim yılı 13. hafta YDS Akademik İngilizce paketi; Cleft Sentences & Quantifiers/Determiners incelikleri, C1–C2 Academic Phrasal Verbs & Prepositional Collocation Trios, Cloze Test & Dialogue Completion stratejileri ve Irrelevant Sentence & Academic Inference/Author's Attitude fasiküllerini, 2 adet 5 şıklı YDS mini denemesini ve 40 sayfalık özgün C1–C2 kolokyum hikâyesini içerir.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "exam_yks_ayt_ea_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "EXAM",
+            "scopeKey": "exam_yks_ayt_ea",
+            "displayName": "YKS AYT Eşit Ağırlık — 13. Hafta Kamp, Fasikül & Mini Deneme Paketi",
+            "relativeZipPath": "years/2026-2027/packs/exam_yks_ayt_ea_w13.zip",
+            "contentVersion": 1,
+            "sha256": "7bf149c7628426d57bf0d4b68a9c0757662e544cec61d5c8bbcf0f2f7d2c7d04",
+            "sizeBytes": 45316,
+            "notesCount": 4,
+            "examsCount": 2,
+            "strategiesCount": 4,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "exam_yks_ayt_ea",
+            "summaryTr": "13. Hafta Sınav Paketi: Üstel-Logaritmik Eşitsizlik ve Diziler • Divan Şiiri Akımları ve Divan Nesri • 19. Yüzyıl Osmanlı Dağılma, Tanzimat-Islahat-Meşrutiyet • Küresel Şehir Fonksiyonları ve Demografik Dönüşüm koç stratejileri, fasikül ders notları ve çözümlü mini denemeler.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "exam_yks_ayt_say_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "EXAM",
+            "scopeKey": "exam_yks_ayt_say",
+            "displayName": "YKS AYT Sayısal — 13. Hafta Kamp, Fasikül & Mini Deneme Paketi",
+            "relativeZipPath": "years/2026-2027/packs/exam_yks_ayt_say_w13.zip",
+            "contentVersion": 1,
+            "sha256": "345cf7ec3dc1c4a109f67ec7632ed073039e9914ea7931659b7d3652a04b3fe6",
+            "sizeBytes": 45301,
+            "notesCount": 4,
+            "examsCount": 2,
+            "strategiesCount": 4,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "exam_yks_ayt_say",
+            "summaryTr": "13. Hafta Sınav Paketi: AYT Matematik Trigonometri Finali • AYT Fizik Elektrik Alan-Potansiyel, Sığaçlar ve Manyetizma • AYT Kimya Kimyasal Denge ve Le Chatelier • AYT Biyoloji Üreme, Embriyonik Gelişim ve Ekoloji koç stratejileri, tam fasikül ders notları ve çözümlü denemeler.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "exam_yks_ayt_soz_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "EXAM",
+            "scopeKey": "exam_yks_ayt_soz",
+            "displayName": "YKS AYT Sözel — 13. Hafta Strateji, Fasikül & Mini Deneme Paketi",
+            "relativeZipPath": "years/2026-2027/packs/exam_yks_ayt_soz_w13.zip",
+            "contentVersion": 1,
+            "sha256": "6460e8be006f77a1c209653c22a85c7a9668b8a890458eee094d4e8badb0e9fb",
+            "sizeBytes": 54818,
+            "notesCount": 5,
+            "examsCount": 2,
+            "strategiesCount": 5,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "exam_yks_ayt_soz",
+            "summaryTr": "2026-2027 eğitim yılı 13. hafta YKS AYT Sözel paketi; Yüzyıllara Göre Divan Şairleri (15–18. yy), 19. Yüzyıl Fermanları ve Meşrutiyet Karşılaştırması, Türkiye'de Sanayi-Ulaşım-Ticaret Ağları, Psikolojide Bellek-Düşünme-Zekâ-Ruh Sağlığı ve Anadolu İrfan Geleneği (Mevlana, Yunus Emre, Hacı Bektaş-ı Veli) fasiküllerini, 2 adet 5 şıklı mini denemeyi ve 40 sayfalık özgün kamp hikâyesini içerir.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "exam_yks_tyt_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "EXAM",
+            "scopeKey": "exam_yks_tyt",
+            "displayName": "YKS TYT — 13. Hafta Kamp, Fasikül & Mini Deneme Paketi",
+            "relativeZipPath": "years/2026-2027/packs/exam_yks_tyt_w13.zip",
+            "contentVersion": 1,
+            "sha256": "a9d9c945bdbf2dfbbbf72c8a028d81e386de267904fd20bd8c6e01155e7490b5",
+            "sizeBytes": 64126,
+            "notesCount": 10,
+            "examsCount": 2,
+            "strategiesCount": 10,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "exam_yks_tyt",
+            "summaryTr": "13. Hafta Sınav Paketi: 10/10 TYT branşında Ses Bilgisi • Çarpanlara Ayırma-Oran • Açıortay-Benzerlik • Isı-Basınç-Kaldırma Kuvveti • Maddenin Hâlleri • Hücre-Âlemler • Türk-İslam Tarihi • İç-Dış Kuvvetler • Felsefe Akımları • Bilgi-İnanç koç stratejileri, fasikül ders notları ve çözümlü denemeler.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
+        },
+        {
+            "packId": "exam_yks_ydt_w13",
+            "academicYear": "2026-2027",
+            "term": 1,
+            "weekNumber": 13,
+            "scopeType": "EXAM",
+            "scopeKey": "exam_yks_ydt",
+            "displayName": "YKS YDT İngilizce — 13. Hafta Strateji, Fasikül & Mini Deneme Paketi",
+            "relativeZipPath": "years/2026-2027/packs/exam_yks_ydt_w13.zip",
+            "contentVersion": 1,
+            "sha256": "a6418042aabbcf3ee7eefa15cb30f8a4ac8769c3118b0a1edb5b4eef36f52b8f",
+            "sizeBytes": 53364,
+            "notesCount": 4,
+            "examsCount": 2,
+            "strategiesCount": 4,
+            "weekNumbers": [
+                13
+            ],
+            "termNumber": 1,
+            "trackId": "exam_yks_ydt",
+            "summaryTr": "2026-2027 eğitim yılı 13. hafta YKS YDT İngilizce paketi; Participle Clauses & Clause Reductions, Conditionals (Types 0–3, Mixed & Inverted) ve Wish/If Only, Paragraph Completion & Irrelevant Sentence, Restatement/Paraphrasing fasiküllerini, 2 adet 5 şıklı YDT mini denemesini ve çift dilli 40 sayfalık özgün kamp hikâyesini içerir.",
+            "packKind": "WEEKLY",
+            "holidayPhase": null
         }
     ]
 }
